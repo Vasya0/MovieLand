@@ -4,8 +4,15 @@ import Version1.Repository.UserRepository;
 import jakarta.persistence.*;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.context.annotation.Bean;
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+import lombok.ToString;
 
-
+//@NoArgsConstructor
+//@AllArgsConstructor
+//@ToString
 @Entity
 @Table(name = "USERS")
 public class User {
@@ -28,15 +35,7 @@ public class User {
         this.password = password;
     }
 
-    @Override
-    public String toString() {
-        return "User{" +
-                "userId=" + userID +
-                ", username='" + username + '\'' +
-                ", email='" + email + '\'' +
-                ", password='" + password + '\'' +
-                '}';
-    }
+
 
     public int getUserID() {
         return userID;

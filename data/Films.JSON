@@ -1,0 +1,30 @@
+[
+  {
+    "nameRUS": "Форрест Гамп",
+    "nameENG": "Forrest Gump",
+    "year": 1994,
+    "price": 10.50,
+    "description": "История простодушного Форреста Гампа, чья жизнь стала отражением ключевых событий американской истории второй половины XX века.",
+    "countries": ["usa"],
+    "genres": ["Drama", "Romance"],
+    "rating": {
+      "imdb": 8.8,
+      "critics": 82,
+      "rate": 93
+    }
+  },
+  {
+    "nameRUS": "Гладиатор",
+    "nameENG": "Gladiator",
+    "year": 2000,
+    "price": 9.99,
+    "description": "Римский генерал Максимус, преданный императором, становится гладиатором и борется за справедливость и свободу.",
+    "countries": ["usa", "uk"],
+    "genres": ["Action", "Drama", "Historical"],
+    "rating": {
+      "imdb": 8.5,
+      "critics": 77,
+      "rate": 89
+    }
+  }
+]
