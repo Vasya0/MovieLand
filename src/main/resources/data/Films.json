@@ -313,7 +313,7 @@
       "nameENG": "Some Other Film",
       "year": 2005,
       "price": 9.50,
-      "description": "Описание фильма ...",
+      "description": "Описание",
       "countries": ["USA"],
       "genres": ["Drama"],
       "rating": {

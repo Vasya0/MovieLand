@@ -12,6 +12,7 @@ import org.slf4j.LoggerFactory;
 import org.springframework.boot.CommandLineRunner;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
+import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 
 import java.io.IOException;
 import java.io.InputStream;
@@ -46,11 +47,15 @@ public class DataLoader {
 
                 if (userRepo.count() == 0) {
                     log.info("users load start");
+                    BCryptPasswordEncoder encoder = new BCryptPasswordEncoder();
                     userRepo.saveAll(List.of(
-                            new User(1, "Admin", "admin1@gmail.com", "pass1"),
-                            new User(2, "Watcher", "admin2@gmail.com", "pass2"),
-                            new User(3, "Observer", "observer@gmail.com", "pass3"),
-                            new User(4, "Alex", "alex@gmail.com", "pass4")
+
+
+
+                            new User(1, "Admin", "admin1@gmail.com", encoder.encode("pass1"),"admin"),
+                            new User(2, "Watcher", "admin2@gmail.com", "pass2","admin"),
+                            new User(3, "Observer", "observer@gmail.com", "pass3","admin"),
+                            new User(4, "Alex", "alex@gmail.com", "pass4","admin")
 
                     ));
                     log.info("users added");

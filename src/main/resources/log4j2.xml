@@ -1,17 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Configuration status="WARN" monitorInterval="60">
 
-    <!-- ====================== -->
-    <!-- 1. Appenders — куда писать -->
-    <!-- ====================== -->
+
     <Appenders>
 
-        <!-- 🖥 Консольный вывод -->
+
         <Console name="Console" target="SYSTEM_OUT">
             <PatternLayout pattern="%d{HH:mm:ss} [%t] %-5level %logger{36} - %msg%n"/>
         </Console>
 
-        <!-- 📄 Основной файл логов -->
+
         <RollingFile name="FileLogger"
                      fileName="logs/app.log"
                      filePattern="logs/archive/app-%d{yyyy-MM-dd}.log.gz">
@@ -19,14 +17,14 @@
                 <Pattern>%d{yyyy-MM-dd HH:mm:ss} %-5p [%t] %c{1}:%L - %m%n</Pattern>
             </PatternLayout>
             <Policies>
-                <!-- Создаёт новый лог каждый день -->
+
                 <TimeBasedTriggeringPolicy interval="1"/>
             </Policies>
-            <!-- Хранить архив максимум 7 дней -->
+
             <DefaultRolloverStrategy max="7"/>
         </RollingFile>
 
-        <!-- 🚨 Лог ошибок отдельно -->
+
         <RollingFile name="ErrorFile"
                      fileName="logs/error.log"
                      filePattern="logs/archive/error-%d{yyyy-MM-dd}.log.gz">
@@ -42,24 +40,22 @@
 
     </Appenders>
 
-    <!-- ====================== -->
-    <!-- 2. Loggers — кто пишет -->
-    <!-- ====================== -->
+
     <Loggers>
 
-        <!-- Твой пакет приложения -->
+
         <Logger name="Version1" level="debug" additivity="false">
             <AppenderRef ref="Console"/>
             <AppenderRef ref="FileLogger"/>
             <AppenderRef ref="ErrorFile"/>
         </Logger>
 
-        <!-- Hibernate чуть потише -->
+
         <Logger name="org.hibernate" level="warn" additivity="false">
             <AppenderRef ref="FileLogger"/>
         </Logger>
 
-        <!-- Spring Framework — info -->
+
         <Logger name="org.springframework" level="info" additivity="false">
             <AppenderRef ref="FileLogger"/>
         </Logger>
