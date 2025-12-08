@@ -1,0 +1,326 @@
+[
+  {
+    "nameRUS": "Форрест Гамп",
+    "nameENG": "Forrest Gump",
+    "year": 1994,
+    "price": 10.50,
+    "description": "История простодушного Форреста Гампа, чья жизнь стала отражением ключевых событий американской истории второй половины XX века.",
+    "countries": ["USA"],
+    "genres": ["Drama", "Romance"],
+    "rating": {
+      "imdb": 8.8,
+      "critics": 82,
+      "rate": 93
+    }
+  },
+  {
+    "nameRUS": "Гладиатор",
+    "nameENG": "Gladiator",
+    "year": 2000,
+    "price": 9.99,
+    "description": "Римский генерал Максимус, преданный императором, становится гладиатором и борется за справедливость и свободу.",
+    "countries": ["USA", "UK"],
+    "genres": ["Action", "Drama", "Historical"],
+    "rating": {
+      "imdb": 8.5,
+      "critics": 77,
+      "rate": 89
+    }
+  },
+  {
+        "nameRUS": "Побег из Шоушенка",
+      "nameENG": "The Shawshank Redemption",
+      "year": 1994,
+      "price": 12.99,
+      "description": "История о несправедливо осужденном банковском клерке, обретающем надежду и дружбу в стенах тюрьмы Шоушенк.",
+      "countries": ["USA"],
+      "genres": ["Drama"],
+      "rating": {
+        "imdb": 9.3,
+        "critics": 1,
+        "rate": 98
+      }
+    },
+    {
+      "nameRUS": "Зеленая миля",
+      "nameENG": "The Green Mile",
+      "year": 1999,
+      "price": 11.50,
+      "description": "Эмоциональная история о охраннике блока смертников и заключенном с чудесным даром, меняющая взгляды на жизнь и смерть.",
+      "countries": ["USA"],
+      "genres": ["Drama", "Fantasy"],
+      "rating": {
+        "imdb": 8.6,
+        "critics": 1,
+        "rate": 91
+      }
+    },
+    {
+      "nameRUS": "Форрест Гамп",
+      "nameENG": "Forrest Gump",
+      "year": 1994,
+      "price": 10.50,
+      "description": "История простодушного Форреста Гампа, чья жизнь стала отражением ключевых событий американской истории второй половины XX века.",
+      "countries": ["USA"],
+      "genres": ["Drama", "Romance"],
+      "rating": {
+        "imdb": 8.8,
+        "critics": 1,
+        "rate": 93
+      }
+    },
+    {
+      "nameRUS": "Список Шиндлера",
+      "nameENG": "Schindler's List",
+      "year": 1993,
+      "price": 13.00,
+      "description": "История предпринимателя, спасшего сотни евреев в годы Второй мировой войны.",
+      "countries": ["USA"],
+      "genres": ["Drama", "Biography", "Historical"],
+      "rating": {
+        "imdb": 9.0,
+        "critics": 1,
+        "rate": 96
+      }
+    },
+    {
+      "nameRUS": "1+1",
+      "nameENG": "The Intouchables",
+      "year": 2011,
+      "price": 9.99,
+      "description": "Тронущая комедия-драма о богатом аристократе, парализованном после несчастного случая, и молодом ухажёре из рабочей среды.",
+      "countries": ["France"],
+      "genres": ["Drama", "Comedy"],
+      "rating": {
+        "imdb": 8.5,
+        "critics": 1,
+        "rate": 89
+      }
+    },
+    {
+      "nameRUS": "Начало",
+      "nameENG": "Inception",
+      "year": 2010,
+      "price": 12.49,
+      "description": "Группа специалистов, способных проникать в сны для кражи и внедрения идей, получает рискованное задание.",
+      "countries": ["USA", "UK"],
+      "genres": ["Action", "Thriller"],
+      "rating": {
+        "imdb": 8.8,
+        "critics": 1,
+        "rate": 94
+      }
+    },
+  {
+    "nameRUS": "На гребне волны",
+    "nameENG": "The Waves Rise",
+    "year": 2015,
+    "price": 10.00,
+    "description": "Фильм-драма о судьбе, любви и борьбе человека с обстоятельствами. (пример заглушки)",
+    "countries": ["USA"],
+    "genres": ["Drama"],
+    "rating": {
+      "imdb": 7.9,
+      "critics": null,
+      "rate": 80
+    }
+  },
+  {
+    "nameRUS": "Матрица",
+    "nameENG": "The Matrix",
+    "year": 1999,
+    "price": 10.99,
+    "description": "Футуристический боевик — иллюзия реальности, выбор и попытка освободить человечество.",
+    "countries": ["USA"],
+    "genres": ["Sci‑Fi", "Action"],
+    "rating": {
+      "imdb": 8.7,
+      "critics": null,
+      "rate": 91
+    }
+  },
+  {
+    "nameRUS": "Бесславные ублюдки",
+    "nameENG": "Inglourious Basterds",
+    "year": 2009,
+    "price": 11.50,
+    "description": "Альтернативная военная драма о сопротивлении и мести во время Второй мировой — дерзко, захватывающе, эмоционально.",
+    "countries": ["USA", "Germany"],
+    "genres": ["War", "Drama", "Adventure"],
+    "rating": {
+      "imdb": 8.3,
+      "critics": null,
+      "rate": 88
+    }
+  },
+    {
+      "nameRUS": "Король Лев",
+      "nameENG": "The Lion King",
+      "year": 1994,
+      "price": 8.99,
+      "description": "История о львёнке, который должен вернуть трон своего отца и восстановить справедливость в саванне.",
+      "countries": ["USA"],
+      "genres": ["Animation", "Adventure", "Drama"],
+      "rating": {
+        "imdb": 8.5,
+        "critics": 1,
+        "rate": 88
+      }
+    },
+    {
+      "nameRUS": "Леон — Профессионал",
+      "nameENG": "Léon: The Professional",
+      "year": 1994,
+      "price": 10.00,
+      "description": "Профессиональный киллер берёт под крыло девочку, родственники которой погибли — вместе они ищут справедливость.",
+      "countries": ["France", "USA"],
+      "genres": ["Action", "Crime", "Drama"],
+      "rating": {
+        "imdb": 8.5,
+        "critics": 1,
+        "rate": 90
+      }
+    },
+  {
+    "nameRUS": "Крёстный отец",
+    "nameENG": "The Godfather",
+    "year": 1972,
+    "price": 13.99,
+    "description": "Эпическая семейная криминальная сага о семье мафиози — власть, честь, преданность и моральный выбор.",
+    "countries": ["USA"],
+    "genres": ["Crime", "Drama"],
+    "rating": {
+      "imdb": 9.2,
+      "critics": null,
+      "rate": 97
+    }
+  },
+  {
+    "nameRUS": "Крёстный отец 2",
+    "nameENG": "The Godfather: Part II",
+    "year": 1974,
+    "price": 14.50,
+    "description": "Продолжение истории семьи Корлеоне — возвышение и падение, прошлое и настоящее, судьбы и предательства.",
+    "countries": ["USA"],
+    "genres": ["Crime", "Drama"],
+    "rating": {
+      "imdb": 9.0,
+      "critics": null,
+      "rate": 95
+    }
+  },
+  {
+    "nameRUS": "Темный рыцарь",
+    "nameENG": "The Dark Knight",
+    "year": 2008,
+    "price": 12.49,
+    "description": "Город Готэм погружён в хаос — супергерой выбирает между справедливостью и жертвой ради спасения невинных.",
+    "countries": ["USA", "UK"],
+    "genres": ["Action", "Crime", "Drama"],
+    "rating": {
+      "imdb": 9.1,
+      "critics": null,
+      "rate": 96
+    }
+  },
+  {
+    "nameRUS": "Властелин колец: Возвращение короля",
+    "nameENG": "The Lord of the Rings: The Return of the King",
+    "year": 2003,
+    "price": 13.99,
+    "description": "Финал великого путешествия в Средиземье — битва добра и зла, судьба королевств, надежда и жертвы.",
+    "countries": ["USA", "New Zealand"],
+    "genres": ["Fantasy", "Adventure", "Drama"],
+    "rating": {
+      "imdb": 9.0,
+      "critics": null,
+      "rate": 95
+    }
+  },
+  {
+    "nameRUS": "Криминальное чтиво",
+    "nameENG": "Pulp Fiction",
+    "year": 1994,
+    "price": 11.00,
+    "description": "Культовая криминальная драма — пересекающиеся истории на грани жизни и смерти, насилие, судьбоносные решения и черный юмор.",
+    "countries": ["USA"],
+    "genres": ["Crime", "Drama"],
+    "rating": {
+      "imdb": 8.9,
+      "critics": null,
+      "rate": 93
+    }
+  },
+
+  {
+    "nameRUS": "Маска",
+    "nameENG": "The Mask",
+    "year": 1994,
+    "price": 7.99,
+    "description": "Скромный банковский клерк превращается в безумного супергероя после того, как находит таинственную маску.",
+    "countries": ["USA"],
+    "genres": ["Comedy", "Fantasy", "Crime"],
+    "rating": {
+      "imdb": 6.9,
+      "critics": 56,
+      "rate": 78
+    }
+  },
+  {
+    "nameRUS": "День сурка",
+    "nameENG": "Groundhog Day",
+    "year": 1993,
+    "price": 9.49,
+    "description": "Телеведущий застревает во временной петле и вынужден проживать один и тот же день снова и снова.",
+    "countries": ["USA"],
+    "genres": ["Comedy", "Fantasy", "Romance"],
+    "rating": {
+      "imdb": 8.0,
+      "critics": 74,
+      "rate": 85
+    }
+  },
+  {
+    "nameRUS": "Щепка",
+    "nameENG": "Sliver",
+    "year": 1993,
+    "price": 6.99,
+    "description": "Женщина поселяется в элитном небоскребе, где вскоре сталкивается с таинственными смертями и слежкой.",
+    "countries": ["USA"],
+    "genres": ["Drama", "Thriller"],
+    "rating": {
+      "imdb": 5.1,
+      "critics": 36,
+      "rate": 55
+    }
+  },
+  {
+    "nameRUS": "День независимости",
+    "nameENG": "Independence Day",
+    "year": 1996,
+    "price": 8.99,
+    "description": "Инопланетное вторжение угрожает Земле, и человечество объединяется для решающей битвы за выживание.",
+    "countries": ["USA"],
+    "genres":  ["Adventure", "Fantasy", "Crime"],
+    "rating": {
+      "imdb": 7.0,
+      "critics": 59,
+      "rate": 72
+    }
+  },
+    {
+      "nameRUS": "Побег из Шоушенка 2",
+      "nameENG": "Some Other Film",
+      "year": 2005,
+      "price": 9.50,
+      "description": "Описание",
+      "countries": ["USA"],
+      "genres": ["Drama"],
+      "rating": {
+        "imdb": 8.2,
+        "critics": 1,
+        "rate": 85
+      }
+    }
+  ]
+
